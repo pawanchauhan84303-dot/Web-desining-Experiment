@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experiment 9 - Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form action="#" method="get">
+        <p><label>Full name: <input type="text" name="name" required></label></p>
+        <p><label>Email: <input type="email" name="email" required></label></p>
+        <p><label>Password: <input type="password" name="password"></label></p>
+        <p><label>Date of birth: <input type="date" name="birth-date"></label></p>
+        <p>Gender:
+            <label><input type="radio" name="gender" value="female"> Female</label>
+            <label><input type="radio" name="gender" value="male"> Male</label>
+            <label><input type="radio" name="gender" value="other"> Other</label>
+        </p>
+        <p><label>Course:
+            <select name="course">
+                <option>Web Design</option>
+                <option>Computer Science</option>
+                <option>Information Technology</option>
+            </select>
+        </label></p>
+        <p><label><input type="checkbox" name="terms" required> I agree to the terms</label></p>
+        <p><input type="submit" value="Register"> <input type="reset" value="Clear"></p>
+    </form>
+</body>
+</html>
